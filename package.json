@@ -1,0 +1,16 @@
+{
+  "name": "oabp-mastra-workflow",
+  "version": "1.0.0",
+  "description": "Mastra.ai workflow for AIGEN OABP AIP-1 missions",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "^0.10.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
